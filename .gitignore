@@ -1,0 +1,4 @@
+node_modules/
+.claude/
+*.apk
+jdk21.zip
